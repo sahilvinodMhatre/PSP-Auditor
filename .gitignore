@@ -1,0 +1,14 @@
+# Compiled output
+bin/
+
+# Reports
+*.html
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
